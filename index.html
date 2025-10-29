@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café con Justicia</title>
+    <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <img src="logoibero.png" alt="Logo de la campaña" id="imagen-bienvenida">
+        <p id="eslogan">Del grano al digno pago, llevando el sabor auténtico directamente a tu taza.</p>
+    </header>
+
+    <!-- Sección de Bienvenida -->
+    <section id="bienvenida">
+        <img src="cafeteros.jpg" alt="Cafetaleros trabajando" class="imagen-bienvenida">
+        <div class="texto-bienvenida">
+            <h2>Bienvenido a la Campaña “Café Justo IBERO”</h2>
+            <p>Apoya a los caficultores en México, quienes luchan por un comercio justo y condiciones laborales dignas. Juntos podemos hacer la diferencia.</p>
+        </div>
+    </section>
+
+    <!-- Contador Dinámico de Ventas -->
+    <section id="contador">
+        <h2>Tazas de Café Vendidas</h2>
+        <div id="contador-cafe">
+            <span id="ventas">0</span> Tazas
+        </div>
+    </section>
+
+    <!-- Botón para el proceso del café -->
+    <!-- Sección del Proceso del Café -->
+<section id="proceso-cafe">
+    <h2>El Proceso del Café</h2>
+    <p>Desde el cultivo hasta la taza, cada paso en la producción del café es crucial para asegurar una calidad excepcional. A continuación te mostramos las principales etapas del proceso del café.</p>
+    
+    <!-- Etapa 1: Cultivo -->
+    <div class="etapa">
+        <img src="imagescultivo.avif" alt="Cultivo del café" class="imagen-etapa">
+        <div class="descripcion-etapa">
+            <h3>1. Cultivo</h3>
+            <p>El café se cultiva en climas tropicales, a gran altitud. Las plantas tardan años en madurar, y se seleccionan las mejores variedades para asegurar calidad.</p>
+        </div>
+    </div>
+
+    <!-- Etapa 2: Cosecha -->
+    <div class="etapa">
+        <img src="imagencosecha.webp" alt="Cosecha del café" class="imagen-etapa">
+        <div class="descripcion-etapa">
+            <h3>2. Cosecha</h3>
+            <p>Las cerezas de café se recogen a mano en su punto óptimo de maduración. Este proceso requiere precisión para obtener el mejor sabor.</p>
+        </div>
+    </div>
+
+    <!-- Etapa 3: Beneficiado -->
+    <div class="etapa">
+        <img src="beneficiadocafe.webp" alt="Beneficiado del café" class="imagen-etapa">
+        <div class="descripcion-etapa">
+            <h3>3. Beneficiado</h3>
+            <p>Las cerezas son procesadas para extraer el grano de café. Esto puede realizarse mediante el método seco o húmedo, dependiendo de la calidad deseada.</p>
+        </div>
+    </div>
+
+    <!-- Etapa 4: Tostado -->
+    <div class="etapa">
+        <img src="imagestostado.jpg" alt="Tostado del café" class="imagen-etapa">
+        <div class="descripcion-etapa">
+            <h3>4. Tostado</h3>
+            <p>El grano de café es tostado a altas temperaturas para liberar sus sabores. Dependiendo del tiempo y la temperatura, se obtienen diferentes perfiles de sabor.</p>
+        </div>
+    </div>
+
+    <!-- Etapa 5: Consumo -->
+    <div class="etapa">
+        <img src="imagesconsumo.jpg" alt="Consumo de café" class="imagen-etapa">
+        <div class="descripcion-etapa">
+            <h3>5. Consumo</h3>
+            <p>El café tostado se muele y se prepara en diversas formas, como espresso, filtrado o en prensa francesa, para disfrutar de su sabor único.</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="voluntario">
+    <h2>¡Aplica para ser parte del programa!</h2>
+    <p>Únete a nuestra campaña para apoyar a los caficultores de la Sierra Nororiente de Puebla. Tu labor consistirá en realizar labores de concientización sobre los procesos de cultivo y cosecha del café, además de asistir en actividades que promuevan el comercio justo y las prácticas sostenibles en la región.</p>
+
+    <h3>¿Qué harías?</h3>
+    <ul>
+        <li>Asistirás a los caficultores en sus labores diarias de cultivo y cosecha.</li>
+        <li>Participarás en talleres sobre el proceso del café, ayudando a crear conciencia sobre la importancia de la sostenibilidad.</li>
+        <li>Contribuirás a la educación sobre comercio justo y prácticas agrícolas responsables.</li>
+    </ul>
+
+    <h3>Traslado a la Sierra Nororiente de Puebla</h3>
+    <p>La Universidad Iberoamericana Puebla se encargará del transporte hacia la Sierra Nororiente de Puebla, donde podrás vivir de cerca la experiencia de la cosecha del café y colaborar directamente con las comunidades cafetaleras.</p>
+
+    <h3>¿Quieres saber más sobre el programa?</h3>
+    <p>Si tienes preguntas sobre cómo puedes formar parte de este proyecto, las actividades específicas o cualquier otro detalle, no dudes en dejar tus datos.</p>
+
+    <!-- Formulario de contacto -->
+    <form id="form-voluntario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required><br>
+
+        <label for="email">Correo Electrónico:</label>
+        <input type="email" id="email" required><br>
+
+        <label for="mensaje">¿Por qué te interesa ser parte del proyecto?</label>
+        <textarea id="mensaje" required></textarea><br>
+
+        <button type="submit">Enviar mi solicitud</button>
+    </form>
+</section>
+
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>&copy; 2025 Café con Justicia. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
